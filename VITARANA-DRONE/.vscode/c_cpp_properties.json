@@ -1,0 +1,25 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/ryan/catkin_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/ryan/catkin_ws/src/VITARANA-DRONE/additional_package_for_vd/gazebo_ros_link_attacher/include/**",
+        "/home/ryan/catkin_ws/src/iiwa_stack/iiwa_hw/include/**",
+        "/home/ryan/catkin_ws/src/iiwa_stack/iiwa_ros/include/**",
+        "/home/ryan/catkin_ws/src/VITARANA-DRONE/vitarana_drone/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
